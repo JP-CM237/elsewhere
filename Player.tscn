@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dqmsieqjnq0t2"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1422833413]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1524588321]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1965339755]
+
+[node name="Node" type="Node" parent="." unique_id=1838723954]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node" unique_id=1505537909]
+
+[node name="AnimationTree" type="AnimationTree" parent="Node" unique_id=1940824375]
