@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://vqhfpsbq3rvg"]
 
-[ext_resource type="Script" uid="uid://c8fnwxqx6w3pb" path="res://scenes/characters/player/player.gd" id="1_6avc5"]
+[ext_resource type="Script" uid="uid://c8fnwxqx6w3pb" path="res://scripts/player.gd" id="1_6avc5"]
 [ext_resource type="Texture2D" uid="uid://b5wubbobmg7tl" path="res://assets/game/Characters/Basic Charakter Actions.png" id="1_t61fv"]
 [ext_resource type="Texture2D" uid="uid://tr41bkd1w75b" path="res://assets/game/Characters/Basic Charakter Spritesheet.png" id="2_686vu"]
 [ext_resource type="Script" uid="uid://ct16ls6e22jxl" path="res://scripts/state_machine/node_state_machine.gd" id="3_hss88"]
-[ext_resource type="Script" uid="uid://dfctyjmvj17mn" path="res://scenes/characters/player/idle_state.gd" id="4_qd3e3"]
-[ext_resource type="Script" uid="uid://httwc7y0a5de" path="res://scenes/characters/player/walk_state.gd" id="5_qd3e3"]
-[ext_resource type="Script" uid="uid://nwskjpemreup" path="res://scenes/characters/player/chopping_state.gd" id="7_mk55u"]
-[ext_resource type="Script" uid="uid://xhhoqne53bad" path="res://scenes/characters/player/tilling_state.gd" id="8_xuses"]
-[ext_resource type="Script" uid="uid://bfbygifwb6en6" path="res://scenes/characters/player/watering_state.gd" id="9_42irl"]
+[ext_resource type="Script" uid="uid://dfctyjmvj17mn" path="res://scripts/idle_state.gd" id="4_qd3e3"]
+[ext_resource type="Script" uid="uid://httwc7y0a5de" path="res://scripts/walk_state.gd" id="5_qd3e3"]
+[ext_resource type="Script" uid="uid://nwskjpemreup" path="res://scripts/chopping_state.gd" id="7_mk55u"]
+[ext_resource type="Script" uid="uid://xhhoqne53bad" path="res://scripts/tilling_state.gd" id="8_xuses"]
+[ext_resource type="Script" uid="uid://bfbygifwb6en6" path="res://scripts/watering_state.gd" id="9_42irl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hss88"]
 atlas = ExtResource("1_t61fv")
@@ -393,10 +393,12 @@ animations = [{
 "speed": 3.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_5h11f"]
-radius = 9.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8re64"]
+radius = 5.0
+height = 10.0
 
 [node name="Player" type="CharacterBody2D" unique_id=147174436]
+collision_layer = 2
 script = ExtResource("1_6avc5")
 current_tool = 3
 
@@ -406,8 +408,8 @@ sprite_frames = SubResource("SpriteFrames_5h11f")
 animation = &"watering_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1145153319]
-position = Vector2(0, -8)
-shape = SubResource("CircleShape2D_5h11f")
+position = Vector2(0, -5)
+shape = SubResource("CapsuleShape2D_8re64")
 
 [node name="StateMachine" type="Node" parent="." unique_id=1717787491 node_paths=PackedStringArray("initial_node_state")]
 script = ExtResource("3_hss88")
