@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bf5n2k0tbtkro"]
+
+[ext_resource type="Shader" uid="uid://ct008xi5pmfh1" path="res://scenes/objects/trees/tree_shake.gdshader" id="1_f4wgc"]
+[ext_resource type="Texture2D" uid="uid://vpp3indg3nht" path="res://assets/game/Objects/Basic Grass Biom things 1.png" id="1_lwbpo"]
+[ext_resource type="PackedScene" uid="uid://dqu8f03mak4q2" path="res://scenes/components/hurt_component.tscn" id="2_sx6ol"]
+[ext_resource type="Script" uid="uid://c7up5rhgqq6wr" path="res://scenes/objects/trees/large_tree.gd" id="2_wjqkr"]
+[ext_resource type="PackedScene" uid="uid://bpaf762a50qxy" path="res://scenes/components/damage_component.tscn" id="3_ivetc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5nhwj"]
+resource_local_to_scene = true
+shader = ExtResource("1_f4wgc")
+shader_parameter/shake_intensity = 0.0
+shader_parameter/shake_speed = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5h11f"]
+atlas = ExtResource("1_lwbpo")
+region = Rect2(16, 0, 32, 32)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5h11f"]
+radius = 5.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5h11f"]
+size = Vector2(16, 23)
+
+[node name="LargeTree" type="Sprite2D" unique_id=1843207296]
+material = SubResource("ShaderMaterial_5nhwj")
+position = Vector2(0, -12)
+texture = SubResource("AtlasTexture_5h11f")
+script = ExtResource("2_wjqkr")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=822082064]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1355475399]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_5h11f")
+
+[node name="HurtComponent" parent="." unique_id=1677538553 instance=ExtResource("2_sx6ol")]
+tool = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtComponent" unique_id=486642872]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_5h11f")
+debug_color = Color(4.5242905e-06, 0.6141882, 0.61183065, 0.41960785)
+
+[node name="DamageComponent" parent="." unique_id=1679852251 instance=ExtResource("3_ivetc")]
+max_damage = 6
