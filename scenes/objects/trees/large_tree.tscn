@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bf5n2k0tbtkro"]
 
-[ext_resource type="Shader" uid="uid://ct008xi5pmfh1" path="res://scenes/objects/trees/tree_shake.gdshader" id="1_f4wgc"]
+[ext_resource type="Shader" uid="uid://ct008xi5pmfh1" path="res://scenes/objects/shake.gdshader" id="1_f4wgc"]
 [ext_resource type="Texture2D" uid="uid://vpp3indg3nht" path="res://assets/game/Objects/Basic Grass Biom things 1.png" id="1_lwbpo"]
 [ext_resource type="PackedScene" uid="uid://dqu8f03mak4q2" path="res://scenes/components/hurt_component.tscn" id="2_sx6ol"]
 [ext_resource type="Script" uid="uid://c7up5rhgqq6wr" path="res://scenes/objects/trees/large_tree.gd" id="2_wjqkr"]
