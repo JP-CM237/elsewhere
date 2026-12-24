@@ -3,8 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://wxc7xh2qjn7" path="res://assets/game/Characters/Free Chicken Sprites.png" id="1_awcwn"]
 [ext_resource type="Script" uid="uid://qt4uqkoxdddt" path="res://scenes/characters/chicken/chicken.gd" id="1_r6a33"]
 [ext_resource type="Script" uid="uid://ct16ls6e22jxl" path="res://scripts/state_machine/node_state_machine.gd" id="2_31inw"]
-[ext_resource type="Script" uid="uid://d340ep7ntwdwh" path="res://scenes/characters/chicken/idle_state.gd" id="3_r6a33"]
-[ext_resource type="Script" uid="uid://buf086xnr8yu5" path="res://scenes/characters/chicken/walk_state.gd" id="4_31inw"]
+[ext_resource type="Script" uid="uid://d340ep7ntwdwh" path="res://scenes/characters/npc_states/idle_state.gd" id="3_r6a33"]
+[ext_resource type="Script" uid="uid://buf086xnr8yu5" path="res://scenes/characters/npc_states/walk_state.gd" id="4_31inw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_asyyu"]
 atlas = ExtResource("1_awcwn")

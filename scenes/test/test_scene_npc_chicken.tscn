@@ -5,9 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://cdjbxolcmk7hr" path="res://scenes/characters/chicken/chicken.tscn" id="3_6nbhr"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_5h11f"]
-vertices = PackedVector2Array(474.92188, 174.6875, 473.14063, 289.21875, 361.71094, 291.82813, 325.54688, 200.99219, 401.17188, 114.82031)
-polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
-outlines = Array[PackedVector2Array]([PackedVector2Array(400, 101, 485, 170, 483, 299, 355, 302, 314, 199)])
+vertices = PackedVector2Array(475.40625, 175.09375, 488.0625, 315.0703, 354.75, 315.9297, 353.96094, 284.20313, 325.34375, 201.22656, 401.17188, 114.82031)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(400, 101, 485, 170, 499, 325, 345, 326, 344, 286, 314, 199)])
 
 [node name="TestSceneNPCChicken" type="Node2D" unique_id=1404483781]
 y_sort_enabled = true
