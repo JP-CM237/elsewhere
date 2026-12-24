@@ -65,6 +65,7 @@ animations = [{
 radius = 4.472136
 
 [node name="Chicken" type="CharacterBody2D" unique_id=2101176847]
+collision_layer = 64
 script = ExtResource("1_r6a33")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=736164497]
@@ -78,6 +79,8 @@ position = Vector2(-1, -4)
 shape = SubResource("CircleShape2D_5h11f")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=472516682]
+path_desired_distance = 10.0
+path_postprocessing = 1
 avoidance_enabled = true
 radius = 5.0
 
