@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cs5lqhvxcix2p"]
+
+[ext_resource type="Theme" uid="uid://dpebj3sfgy3ip" path="res://scenes/ui/game_ui_theme.tres" id="1_e2vrk"]
+[ext_resource type="PackedScene" uid="uid://cmd3nglppvjou" path="res://scenes/ui/tool_panel.tscn" id="2_gusqm"]
+
+[node name="GameScreen" type="CanvasLayer" unique_id=420677034]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1950141671]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_e2vrk")
+
+[node name="ToolPanel" parent="MarginContainer" unique_id=1891621188 instance=ExtResource("2_gusqm")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
