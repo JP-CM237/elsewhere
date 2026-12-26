@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://wfulen6m7aqd"]
+
+[ext_resource type="Texture2D" uid="uid://ds3i715wpsfht" path="res://assets/game/Objects/Egg item.png" id="1_h452w"]
+[ext_resource type="PackedScene" uid="uid://1arpn5uexqvf" path="res://scenes/components/collectable_component.tscn" id="2_twloa"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5h11f"]
+radius = 7.0
+
+[node name="Egg" type="Sprite2D" unique_id=1074778305]
+y_sort_enabled = true
+texture = ExtResource("1_h452w")
+
+[node name="CollectableComponent" parent="." unique_id=1919569798 instance=ExtResource("2_twloa")]
+collectable_name = "egg"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent" unique_id=1229469777]
+shape = SubResource("CircleShape2D_5h11f")

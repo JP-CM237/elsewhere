@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dtsanjblm6wkr"]
+
+[ext_resource type="Texture2D" uid="uid://d4doa1acm51pl" path="res://assets/game/Objects/Simple_Milk_and_grass_item.png" id="1_h1788"]
+[ext_resource type="PackedScene" uid="uid://1arpn5uexqvf" path="res://scenes/components/collectable_component.tscn" id="2_8f0fc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5h11f"]
+radius = 6.0
+height = 16.0
+
+[node name="Milk" type="Sprite2D" unique_id=1388297781]
+texture = ExtResource("1_h1788")
+hframes = 4
+frame = 2
+
+[node name="CollectableComponent" parent="." unique_id=1919569798 instance=ExtResource("2_8f0fc")]
+collectable_name = "milk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent" unique_id=1196898202]
+y_sort_enabled = true
+shape = SubResource("CapsuleShape2D_5h11f")

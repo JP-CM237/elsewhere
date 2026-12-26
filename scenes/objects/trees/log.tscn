@@ -11,10 +11,10 @@ region = Rect2(80, 32, 16, 16)
 radius = 7.0
 
 [node name="Log" type="Sprite2D" unique_id=1196746123]
+y_sort_enabled = true
 texture = SubResource("AtlasTexture_ypkdu")
 
 [node name="CollectableComponent" parent="." unique_id=1919569798 instance=ExtResource("2_s5rqd")]
-collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent" unique_id=1056155606]
 shape = SubResource("CircleShape2D_5h11f")
