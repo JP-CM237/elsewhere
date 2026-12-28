@@ -17,6 +17,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 ToolManager="*uid://em20bicia244"
+InventoryManager="*uid://buuur80gc033n"
 
 [display]
 
